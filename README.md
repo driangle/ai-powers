@@ -14,7 +14,7 @@ From inside Claude Code interactive mode:
 /plugin install <plugin_name>@driangle-ai-powers
 ```
 
-Available plugins: `pr-workflow`, `codebase-analysis`, `codebase-ops`, `release`, `planning`, `execution`, `retrospective`, `machine-ops`, `audio`
+Available plugins: `pr-workflow`, `codebase-analysis`, `codebase-ops`, `release`, `planning`, `execution`, `retrospective`, `machine-ops`, `audio`, `pages`
 
 ## Skills
 
@@ -80,6 +80,10 @@ Available plugins: `pr-workflow`, `codebase-analysis`, `codebase-ops`, `release`
 
 - **vst** - Know the VST3 and Audio Unit plugins installed on a Mac: a cached catalog of which ones open and make sound outside a DAW, every parameter and preset file of each, and auditions that render a fixed test into a WAV, a spectrogram and plain-word measurements (brightness, attack, release, pitch tracking, stereo width, reverb tail), plus a notes file for the user's own descriptions. Script-backed (pedalboard via `uv`); macOS only
 - **supercollider-vst** - Write SuperCollider synths and scores that run VST plugins through the VSTPlugin extension: the SynthDef and controller pattern, sandbox mode, MIDI and patterns, parameters by name or swept from a UGen by index, presets, and offline rendering with `Score.recordNRT`; with a live and an NRT example checked on a real machine
+
+### pages
+
+- **local-page** - Build a local web page about whatever matters in the session (a plan, analysis, decision, report, dataset or explainer) as one self-contained HTML file that works offline from disk, in the form the content calls for (explainer, dashboard, calculator, checklist, timeline, comparison or a mix); asks when the scope or page type is unclear, links it from the source document, checks it in a browser at phone width and in dark mode, and keeps it local unless the user asks to publish
 
 ## Agents
 

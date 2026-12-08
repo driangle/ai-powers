@@ -6,7 +6,7 @@
   },
   "metadata": {
     "description": "PR workflow and commit skills",
-    "version": "0.0.66"
+    "version": "0.0.67"
   },
   "plugins": [
     {
@@ -100,6 +100,13 @@
       "source": "./plugins/audio",
       "strict": false,
       "skills": ["./vst", "./supercollider-vst"]
+    },
+    {
+      "name": "pages",
+      "description": "Local web pages for whatever matters in a session: a plan, analysis, decision, report, dataset or explainer as one self-contained offline HTML file, shaped to the content (explainer, dashboard, calculator, checklist, timeline, comparison)",
+      "source": "./plugins/pages",
+      "strict": false,
+      "skills": ["./local-page"]
     }
   ]
 }

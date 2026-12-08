@@ -83,7 +83,7 @@ Available plugins: `pr-workflow`, `codebase-analysis`, `codebase-ops`, `release`
 
 ### pages
 
-- **local-page** - Build a local web page about whatever matters in the session (a plan, analysis, decision, report, dataset or explainer) as one self-contained HTML file that works offline from disk, in the form the content calls for (explainer, dashboard, calculator, checklist, timeline, comparison or a mix); asks when the scope or page type is unclear, links it from the source document, checks it in a browser at phone width and in dark mode, and keeps it local unless the user asks to publish
+- **local-page** - Build a local web page about whatever matters in the session (a plan, analysis, decision, report, dataset or explainer) as one self-contained HTML file that works offline from disk, in the form the content calls for (explainer, dashboard, calculator, checklist, timeline, comparison or a mix); asks when the scope or page type is unclear, links it from the source document, checks it in a browser at phone width and in dark mode, keeps it updated in place as later work in the session changes what it shows (unless the user says not to), and keeps it local unless the user asks to publish
 
 ## Agents
 

@@ -14,7 +14,7 @@ From inside Claude Code interactive mode:
 /plugin install <plugin_name>@driangle-ai-powers
 ```
 
-Available plugins: `pr-workflow`, `codebase-analysis`, `codebase-ops`, `release`, `planning`, `execution`, `retrospective`, `machine-ops`, `audio`, `pages`
+Available plugins: `pr-workflow`, `codebase-analysis`, `codebase-ops`, `release`, `planning`, `execution`, `retrospective`, `machine-ops`, `audio`, `pages`, `chess`
 
 ## Skills
 
@@ -84,6 +84,10 @@ Available plugins: `pr-workflow`, `codebase-analysis`, `codebase-ops`, `release`
 ### pages
 
 - **local-page** - Build a local web page about whatever matters in the session (a plan, analysis, decision, report, dataset or explainer) as one self-contained HTML file that works offline from disk, in the form the content calls for (explainer, dashboard, calculator, checklist, timeline, comparison or a mix); asks when the scope or page type is unclear, links it from the source document, checks it in a browser at phone width and in dark mode, keeps it updated in place as later work in the session changes what it shows (unless the user says not to), and keeps it local unless the user asks to publish
+
+### chess
+
+- **chess-stats** - Look up a player's Chess.com ratings, records and games through the public API, with no sign-in: current and peak ratings, rating by month, recent games, results by opening, color and time of day, how games ended, and the moves of any game. Asks for your username once and saves it in `~/.config/chess-stats/`. Script-backed (plain Python 3)
 
 ## Agents
 

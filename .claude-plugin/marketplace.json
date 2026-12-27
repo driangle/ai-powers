@@ -6,7 +6,7 @@
   },
   "metadata": {
     "description": "PR workflow and commit skills",
-    "version": "0.0.68"
+    "version": "0.0.69"
   },
   "plugins": [
     {
@@ -107,6 +107,13 @@
       "source": "./plugins/pages",
       "strict": false,
       "skills": ["./local-page"]
+    },
+    {
+      "name": "chess",
+      "description": "Chess.com lookups through the public API: ratings, records, recent games, rating trends, and results by opening, color and time of day",
+      "source": "./plugins/chess",
+      "strict": false,
+      "skills": ["./chess-stats"]
     }
   ]
 }
